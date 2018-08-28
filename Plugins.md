@@ -54,3 +54,28 @@ You pass all the parameters in the 'options' attribute as shown ..
           data-initial-value='[{"text": "Please, select one option", "value" : ""}, {"text": "A tree", "value" : "1"}, {"text": "An apple", "value" : "2"}]'
 	}}
 ```
+
+## updown
+
+Its a proprietary input field plugin aggregated to the BADE project
+
+
+
+To activate add the code bellow to your field definition 
+
+```javascript
+'plugin':{
+  'name': 'updown', 
+  'options': {
+    'min': '0',
+    'max':'255',
+    'cicle': true
+  }
+}
+```
+
+The parameters are as shown:
+
+* **min**: the minimum acceptable value;
+* **max**: the maximum acceptable value;
+* **cycle**: defines if the field should go to max whenever the field is on min value and the down button is clicked or the other way around.
