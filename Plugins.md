@@ -59,7 +59,8 @@ You pass all the parameters in the 'options' attribute as shown ..
 
 Its a proprietary input field plugin aggregated to the BADE project
 
-
+Bellow visual sample of how it would be shown:<br />
+![Visual Sample of the "updown" plugin](https://user-images.githubusercontent.com/669705/44759339-fa7aa180-ab0f-11e8-84e7-aac86f32a582.png)
 
 To activate add the code bellow to your field definition 
 
