@@ -37,6 +37,16 @@ it only pass the "999" mask to the inputmask plugin as if you would be calling $
 
 This way would be like if you wore calling $('#field').inputmask('decimal', obj_var); yourself.
 
+
+Some other samples:
+1) 'plugin':{'name':'inputmask', 'params':['integer']}
+2) 'plugin': {'name': 'inputmask', 'params': ["(99) 9999-9999", "(99) 999.999.999"]}
+3) 'plugin': {'name': 'inputmask', 'params': ['99.999-999']}
+
+
+The only BADE param aside name is the 'params' option which is an array of one of thow parameters, thos parameters are used to pass directly to the imputmask plugin function itself.
+
+
 ## fastselect
 Project Page: https://dbrekalo.github.io/fastselect/
 
