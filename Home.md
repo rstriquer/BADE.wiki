@@ -25,6 +25,24 @@ and stuff.
 
 To use the plugin in you page you'd have to have ...
 
+... a bootstrap "default_modal" configured as shown (pays attention to 'id's properties of the code which can't be other them the above)
+
+```html
+<div class="modal modal-default fade" id="default_modal" style="display: none;"><div class="modal-dialog"><div class="modal-content">
+<div class="modal-header">
+	<button type="button" class="close" data-dismiss="modal" aria-label="Close">
+		<span aria-hidden="true">×</span>
+	</button>
+	<h4 class="modal-title" id="default_title"></h4>
+</div>
+<div class="modal-body" id="default_content"></div>
+<div class="modal-footer">
+	<button type="button" class="btn btn-default pull-left" id="default_modal_close" data-dismiss="modal">Close</button>
+	<button type="button" class="btn btn-primary" id="default_modal_salvar" data-loading-text="<i class='fa fa-spinner fa-spin' style='font-size:24px'></i>">Save</button>
+</div>
+</div></div></div>
+```
+
 ... a link to load the plugin in the HTML file
 
 ```html
