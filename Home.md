@@ -4,6 +4,8 @@ If you are new to the project pleas read the [README.md](https://github.com/rstr
 
 For more details use the pages menu on the right to navigate in the project wiki pages.
 
+And by the way ... Yes, thank you. I'm very creative! BADE means Bootstrap AdminLTE DataTable Editor! For it was made to use with [AdminLTE](https://adminlte.io/themes/AdminLTE/) interface.
+
 ## Instalation
 
 create a directory wherever you wish in your project's structure and use the old and gold ...
