@@ -57,6 +57,12 @@ form field type, should be
 * s) Select field;
 * r) Radio button;
 
+Its also possible to specify an html specific type using the html_type attribute described bellow.
+
+#### html_type
+
+Can be any html5 specific type (color, date, datetime-local, email, month, number, range, search, tel, time, url, week) and its used only with the "i" type
+
 #### plugin
 
 Plugin parameters to pass to
