@@ -81,7 +81,9 @@ Tells the BADE which plugin to use in the field. Obrigatoty if to use any plugin
 
 ##### options
 
-plugin configurations if necessary. Obrigatoty whenever using fastselect plugin
+plugin or field configurations, if necessary.
+
+Obrigatoty whenever using fastselect or inputmask plugin
 
 ##### params
 
@@ -121,7 +123,24 @@ Receaves a triggered function through the icon click action
 
 #### options
 
-If the field is a SELECT input type Whenever field is multiple options leave them here
+If the field is a SELECT input type whenever field is multiple options leave them here
+
+When using CHECKBOX input type (type="ck") "options" is used to translate the "on"/"off" state to whatever you feel like.
+
+Sample for "ck" field type
+```javascript
+'options': [{'on': 'Sim', 'off': 'Não'}]
+```
+
+Sample for "i" field type
+```javascript
+'options': [
+   {'label': 'Please Select on Option', 'value': '', 'default': true},
+   {'label': 'First Name', 'value':'FN'},
+   {'label': 'Middle Name', 'value':'MN'},
+   {'label': 'Last Name', 'value':'LN'},
+]
+```
 
 ##### label
 
