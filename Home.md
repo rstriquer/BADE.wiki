@@ -23,6 +23,15 @@ Portuguese-Brasil and English-USA, so ... if you are fond of any other language 
 to fork! Go around, make some changes and get back to us about translations
 and stuff.
 
+## Dependencies References
+
+Dependencies references are quite useful whenever developing, therefore we list the following projects used:
+* [Twitter Bootstrap](http://getbootstrap.com/): http://getbootstrap.com/
+* [jQuery from jQuery Foundation](http://jquery.com/): http://jquery.com/
+* [SpryMedia DataTables](https://datatables.net/examples/styling/bootstrap.html): https://datatables.net/examples/styling/bootstrap.html
+* [dbrekalo fastselect](https://dbrekalo.github.io/fastselect/): https://dbrekalo.github.io/fastselect/
+* [RobinHerbots Inputmask](https://robinherbots.github.io/Inputmask/): https://robinherbots.github.io/Inputmask/
+
 ## How To Use
 
 To use the plugin in you page you'd have to have ...
