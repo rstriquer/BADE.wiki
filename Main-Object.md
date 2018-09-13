@@ -38,6 +38,7 @@ title of the table column
 
 Input form placeholder, used for input and text fields only
 * Ignored when using mask parameter or in a 'img' field type
+* All ' (tilde) used in the string will be converted to " (double quotes) whenever building the form.
 
 #### default
 
