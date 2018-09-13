@@ -50,6 +50,8 @@ When updating we use this field. Its more of an intern field
 
 #### type
 
+This property was created to separate "img" field from the others. As time pass BADE evolved into a more complex code, when we sought to use HTML5 we chosse as well to keep some BADE types, therefor "type" controls the BADE field type and we could say the "html_type" controls the sub-type of the "i" BADE field type.
+
 form field type, should be 
 * i) Input;
 * t) textfield;
@@ -62,6 +64,8 @@ Its also possible to specify an html specific type using the html_type attribute
 #### html_type
 
 Can be any html5 specific type (color, date, datetime-local, email, month, number, range, search, tel, time, url, week) and its used only with the "i" type
+
+See "type" property above to a better understand of why html_type specific was created.
 
 #### plugin
 
