@@ -49,6 +49,10 @@ default value fot input field
 
 When updating we use this field. Its more of an intern field
 
+#### maxlength
+
+Similar to the same HTML property, it limits the size of the string in an input type field.
+
 #### type
 
 This property was created to separate "img" field from the others. As time pass BADE evolved into a more complex code, when we sought to use HTML5 we chosse as well to keep some BADE types, therefor "type" controls the BADE field type and we could say the "html_type" controls the sub-type of the "i" BADE field type.
